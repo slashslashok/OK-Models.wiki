@@ -1,4 +1,7 @@
 # Welcome to the OK Models wiki!
-Visit the Models page for information on how to create the models in this pack.
-
+This wiki is a reference sheet for the models in this resource pack.
+# Models
+![](https://i.imgur.com/UH15E65.png)
+### FLAT SCREEN TV
+Rename Block of Iron to "TV"
 
